@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yılbaşı Çekilişi - Admin Panel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container {
+            max-width: 800px;
+            width: 95%;
+            margin: 2rem auto;
+        }
+
+        .user-table-container {
+            margin-top: 2rem;
+            max-height: 300px;
+            overflow-y: auto;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            color: #fff;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        th {
+            color: var(--primary-gold);
+        }
+
+        .input-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1rem;
+        }
+
+        .admin-controls {
+            margin-top: 2rem;
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .status-badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 5px 10px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="snowCanvas"></canvas>
+
+    <div class="app-container admin-container">
+        <header>
+            <h1>🎅 Yönetim Paneli 🎄</h1>
+            <p>Kullanıcıları Ekle ve Çekilişi Başlat ⚙️</p>
+            <div id="statusBadge" class="status-badge">Durum: Bekleniyor ⏳</div>
+        </header>
+
+        <div class="input-row">
+            <input type="text" id="nameInput" placeholder="Ad Soyad ✏️" autocomplete="off">
+            <input type="text" id="usernameInput" placeholder="Kullanıcı Adı 👤" autocomplete="off">
+            <input type="text" id="passwordInput" placeholder="Şifre 🗝️" autocomplete="off">
+            <button id="addBtn" onclick="addUser()">Ekle ✨</button>
+        </div>
+
+        <div class="user-table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>İsim</th>
+                        <th>Kullanıcı Adı</th>
+                        <th>Şifre</th>
+                        <th>Sil</th>
+                    </tr>
+                </thead>
+                <tbody id="userTableBody">
+                    <!-- Users injected here -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="admin-controls">
+            <button class="primary-btn" id="drawBtn" onclick="runDraw()">🎲 Çekilişi Başlat 💖</button>
+            <button class="primary-btn" onclick="downloadData()" style="background:#3498db;">💾 Verileri İndir
+                (data.json)</button>
+            <button class="secondary-btn" onclick="resetSystem()"
+                style="margin-top:0; border-color: #e74c3c; color: #e74c3c;">🗑️ Sistemi Sıfırla</button>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <a href="index.html" target="_blank" style="color: var(--primary-gold); text-decoration: none;">➡️ Çekiliş
+                Ekranına Git 💃</a>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

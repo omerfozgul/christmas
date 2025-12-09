@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yılbaşı Çekilişi - Giriş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="snowCanvas"></canvas>
+    <audio id="bgMusic" loop>
+        <source src="jingle.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <h1>🎄🎁 Kızlarıma Özel Yılbaşı Çekilişi 🎁🎄</h1>
+            <p id="welcome-message">Lütfen ismini ve sana verilen şifreni gir güzellik 💖</p>
+        </header>
+
+        <!-- View 1: Login -->
+        <div id="login-view" class="view active">
+            <div class="login-form">
+                <input type="text" id="usernameInput" placeholder="İsim 🙋‍♀️"
+                    style="display:block; width:100%; margin-bottom:10px;">
+                <input type="text" id="passwordInput" placeholder="Şifre 🗝️"
+                    style="display:block; width:100%; margin-bottom:10px;">
+                <button class="primary-btn" onclick="login()">Giriş yapabilirsin bebekk 🤩</button>
+            </div>
+            <div id="loginError" style="color: #e74c3c; margin-top: 10px; display: none;">Hatalı kullanıcı adı veya
+                şifre!</div>
+        </div>
+
+        <!-- View 2: Reveal Results -->
+        <div id="reveal-view" class="view hidden">
+            <h2 id="welcomeMsg">Hoşgeldin!</h2>
+            <div id="cardContainer" class="card-container">
+                <!-- Interactive Reveal Card will be injected here -->
+            </div>
+
+            <button class="secondary-btn" onclick="logout()">Çıkış Yap 🚪</button>
+        </div>
+    </div>
+
+    <script src="user.js"></script>
+    <script>
+        document.addEventListener('click', function () {
+            var audio = document.getElementById("bgMusic");
+            audio.play().catch(function (error) {
+                console.log("Audio play failed currently (user interaction needed): " + error);
+            });
+        }, { once: true });
+    </script>
+</body>
+
+</html>
