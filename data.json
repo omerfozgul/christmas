@@ -1,5 +1,98 @@
 {
-    "users": [],
-    "matches": {},
-    "isDrawn": false
+  "users": [
+    {
+      "name": "neşoş",
+      "username": "nese",
+      "password": "Neseli_Panda23",
+      "emoji": "🧚‍♀️"
+    },
+    {
+      "name": "zeynepp",
+      "username": "zeynep_sahin",
+      "password": "Zeynep_Seker55",
+      "emoji": "🤶"
+    },
+    {
+      "name": "refiş",
+      "username": "refia",
+      "password": "Refis_Kurabiye77",
+      "emoji": "👧"
+    },
+    {
+      "name": "nilü",
+      "username": "nilufer",
+      "password": "CicekNilu_007",
+      "emoji": "👱‍♀️"
+    },
+    {
+      "name": "senoş",
+      "username": "sena",
+      "password": "Sena_Minnos22",
+      "emoji": "👩‍🦰"
+    },
+    {
+      "name": "arkadaşımmm",
+      "username": "deren",
+      "password": "Deren_Poncik44",
+      "emoji": "👱‍♀️"
+    },
+    {
+      "name": "avucatımız",
+      "username": "beyza",
+      "password": "BeyzaLaw_Boss99",
+      "emoji": "🧚‍♀️"
+    },
+    {
+      "name": "güllüm",
+      "username": "gul_nihal",
+      "password": "GulGul_Petek77",
+      "emoji": "👩‍🦳"
+    },
+    {
+      "name": "nimetoloji",
+      "username": "nimet",
+      "password": "Nimet_Tatli2024",
+      "emoji": "🤶"
+    },
+    {
+      "name": "şeymacımm",
+      "username": "seyma",
+      "password": "Seyma_Kiraz33",
+      "emoji": "👩‍🦳"
+    },
+    {
+      "name": "reyyancımm",
+      "username": "reyyan",
+      "password": "Reyyan_Cicek33",
+      "emoji": "👩‍🦱"
+    },
+    {
+      "name": "şeboli",
+      "username": "sebnem",
+      "password": "Sebnem_Yildiz77",
+      "emoji": "👱‍♀️"
+    },
+    {
+      "name": "semoş",
+      "username": "sema",
+      "password": "Sema_Pamuk88",
+      "emoji": "👧"
+    }
+  ],
+  "matches": {
+    "nese": "avucatımız",
+    "zeynep_sahin": "şeymacımm",
+    "refia": "nilü",
+    "nilufer": "güllüm",
+    "sena": "semoş",
+    "deren": "şeboli",
+    "beyza": "senoş",
+    "gul_nihal": "nimetoloji",
+    "nimet": "neşoş",
+    "seyma": "reyyancımm",
+    "reyyan": "zeynepp",
+    "sebnem": "arkadaşımmm",
+    "sema": "refiş"
+  },
+  "isDrawn": true
 }
